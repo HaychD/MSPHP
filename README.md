@@ -14,3 +14,4 @@ This project was initally created to help with making a debugger specifically fo
 
 - JSON reference looping complications (As to current knowledge is unfixable in PHP)
 - Unsure if ALL APIs from MSP work for this project, but is known to work for quite a lot so far
+- Checksum currently may not have ArrayCollection support
