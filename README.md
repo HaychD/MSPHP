@@ -1,6 +1,7 @@
 # MSPHP
 
 Is a complete recreation of MovieStarPlanet's AMF (Action Message Format) Serialization/Deserialization systems, created by me in PHP.
+(I decided to include C# versions + will update later with GO versions. Most likely all no longer work but showing it anyway.)
 
 ## Objective
 
